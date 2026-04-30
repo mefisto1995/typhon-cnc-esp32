@@ -1,0 +1,15 @@
+# Arduino
+*.elf
+*.bin
+*.hex
+build/
+.pio/
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
